@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+
+ body {
+    font-family: 'Roboto', sans-serif;
+ }
+
+ header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 20px;
+ }
+
+ .container-menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+ }
+
+ .menu-nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 8px;
+ }
+
+ .menu-nav ol {
+    display: flex;
+    align-items: center;
+ }
+
+ #menu-icon {
+    width: 24px;
+    cursor: pointer;
+ }
+
+ #img-logo {
+    width: 20px;
+    cursor: pointer;
+ }
+
+ #youtub {
+    width: 90px;
+    height: 20px;
+ }
+
+ .container-user {
+    
+    display: flex;
+    align-items: center;
+    
+ }
+
+ #user-icons {
+   display: flex;
+   gap: 15px;
+   list-style: none;
+ }
+
+ .video-container {
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+   margin-top: 30px;
+ }
+
+ #video-iframe {
+   width: 700px;
+   height: 400px;
+   border-radius: 10px;
+ }
+
+ .video-description {
+   font-size: 18px;
+   color: #000;
+   text-align: center;
+   width: 700px;
+ }
+
+ #video-actions-icon {
+   display: flex;
+   gap: 15px;
+   list-style: none;
+ }
+
+ .sidebar {
+   display: flex;
+   justify-content: flex-end;
+   align-self: flex-start;
+   align-items: flex-start;  
+ }
+
+ main {
+   display: flex;
+   justify-content: space-between;
+   align-items: flex-start;
+   width: 100%;
+ }
+
+ .sidebar ol {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+ }
+ 
